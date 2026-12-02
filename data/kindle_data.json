@@ -154,10 +154,16 @@
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-02"
   ],
   "current_daily_streak": {
-    "duration": 0
+    "duration": 1,
+    "readingMarketplace": 1,
+    "utcEndTime": "2026-12-02T08:00:00.000Z",
+    "start": "2026-12-02T00:00:00.000Z",
+    "end": "2026-12-02T00:00:00.000Z",
+    "ttl": 1796237623
   },
   "longest_daily_streak": {
     "duration": 86,
@@ -167,12 +173,12 @@
     "end": "2026-01-10T00:00:00.000Z"
   },
   "current_weekly_streak": {
-    "duration": 3,
+    "duration": 4,
     "readingMarketplace": 1,
-    "utcEndTime": "2026-11-25T08:00:00.000Z",
+    "utcEndTime": "2026-12-02T08:00:00.000Z",
     "start": "2026-11-14T00:00:00.000Z",
-    "end": "2026-11-25T00:00:00.000Z",
-    "ttl": 1796129011
+    "end": "2026-12-02T00:00:00.000Z",
+    "ttl": 1796237623
   },
   "longest_weekly_streak": {
     "duration": 23,
@@ -589,16 +595,16 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 30,
+    "daysLeftInCurrentChallenge": 29,
     "totalAvailableAchievements": 15,
     "totalEarnedAchievements": 4,
     "achievementsDisplayAttributes": [
       {
-        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_BronzeReader_abcc96d3-fe9e-36d9-8eda-b766f940899e.png",
-        "quantity": 1,
-        "title": "Bronze Reader",
+        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_HeadStart_cd65787c-fd83-3d0d-9dda-99be74a0da68.png",
+        "quantity": 3,
+        "title": "Head Start",
         "isUnrevealedMysteryAchievement": false,
-        "hasLevel": false
+        "hasLevel": true
       },
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_GoldReader_ac8cd0df-960b-3141-8675-e87eac63b93f.png",
