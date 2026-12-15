@@ -163,10 +163,17 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15"
   ],
   "current_daily_streak": {
-    "duration": 0
+    "duration": 2,
+    "readingMarketplace": 1,
+    "utcEndTime": "2026-12-15T08:00:00.000Z",
+    "start": "2026-12-14T00:00:00.000Z",
+    "end": "2026-12-15T00:00:00.000Z",
+    "ttl": 1797355306
   },
   "longest_daily_streak": {
     "duration": 86,
@@ -176,12 +183,12 @@
     "end": "2026-01-10T00:00:00.000Z"
   },
   "current_weekly_streak": {
-    "duration": 5,
+    "duration": 6,
     "readingMarketplace": 1,
-    "utcEndTime": "2026-12-11T08:00:00.000Z",
+    "utcEndTime": "2026-12-15T08:00:00.000Z",
     "start": "2026-11-14T00:00:00.000Z",
-    "end": "2026-12-11T00:00:00.000Z",
-    "ttl": 1797247124
+    "end": "2026-12-15T00:00:00.000Z",
+    "ttl": 1797355306
   },
   "longest_weekly_streak": {
     "duration": 23,
@@ -598,16 +605,16 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 17,
+    "daysLeftInCurrentChallenge": 16,
     "totalAvailableAchievements": 15,
-    "totalEarnedAchievements": 4,
+    "totalEarnedAchievements": 5,
     "achievementsDisplayAttributes": [
       {
-        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_HeadStart_cd65787c-fd83-3d0d-9dda-99be74a0da68.png",
-        "quantity": 3,
-        "title": "Head Start",
+        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_SeasonsReadings_07bd9ddc-5675-3b19-b7d6-ca21becbd957.png",
+        "quantity": 1,
+        "title": "Season's Readings",
         "isUnrevealedMysteryAchievement": false,
-        "hasLevel": true
+        "hasLevel": false
       },
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_GoldReader_ac8cd0df-960b-3141-8675-e87eac63b93f.png",
