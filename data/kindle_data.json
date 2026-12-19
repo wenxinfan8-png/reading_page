@@ -165,10 +165,17 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-17",
+    "2026-12-18"
   ],
   "current_daily_streak": {
-    "duration": 0
+    "duration": 2,
+    "readingMarketplace": 1,
+    "utcEndTime": "2026-12-18T08:00:00.000Z",
+    "start": "2026-12-17T00:00:00.000Z",
+    "end": "2026-12-18T00:00:00.000Z",
+    "ttl": 1797648904
   },
   "longest_daily_streak": {
     "duration": 86,
@@ -180,10 +187,10 @@
   "current_weekly_streak": {
     "duration": 6,
     "readingMarketplace": 1,
-    "utcEndTime": "2026-12-15T08:00:00.000Z",
+    "utcEndTime": "2026-12-18T08:00:00.000Z",
     "start": "2026-11-14T00:00:00.000Z",
-    "end": "2026-12-15T00:00:00.000Z",
-    "ttl": 1797562691
+    "end": "2026-12-18T00:00:00.000Z",
+    "ttl": 1797648904
   },
   "longest_weekly_streak": {
     "duration": 23,
@@ -202,6 +209,30 @@
       }
     },
     "titles_read": [
+      {
+        "asin": "RSVMALV7BJDNTGO67JL4RKPTXENDLIRH",
+        "read_event_id": "b3d4f6c9-4d12-4837-8ff8-f5b333408f77",
+        "date_read": "2026-12-18T16:17:15-08:00",
+        "content_type": "PDOC",
+        "source_origin": "KINDLE",
+        "book_uri": "UNKNOWN"
+      },
+      {
+        "asin": "VBU2PCKLFD36KJYLJVJAPKZE5FFWBXFJ",
+        "read_event_id": "1a20979e-5b7a-43cf-b2ba-6c0fda0df694",
+        "date_read": "2026-12-18T06:38:24-08:00",
+        "content_type": "PDOC",
+        "source_origin": "KINDLE",
+        "book_uri": "UNKNOWN"
+      },
+      {
+        "asin": "OMUG2J6SRFBS7FWDGXUC7CFCWN3RN3S4",
+        "read_event_id": "da83cfc8-60e8-4856-8b45-2f045940b341",
+        "date_read": "2026-12-18T05:57:07-08:00",
+        "content_type": "PDOC",
+        "source_origin": "KINDLE",
+        "book_uri": "UNKNOWN"
+      },
       {
         "asin": "EA8F37FFA02D48879B711D645A62A0B0",
         "read_event_id": "2187e0b1-e410-4dab-9b65-b0ae6f141d2d",
@@ -600,14 +631,14 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 14,
+    "daysLeftInCurrentChallenge": 13,
     "totalAvailableAchievements": 15,
-    "totalEarnedAchievements": 5,
+    "totalEarnedAchievements": 8,
     "achievementsDisplayAttributes": [
       {
-        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_SeasonsReadings_07bd9ddc-5675-3b19-b7d6-ca21becbd957.png",
+        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_Bibliophile_d161990b-8b2f-35d9-bc70-db6ec211dd51.png",
         "quantity": 1,
-        "title": "Season's Readings",
+        "title": "Bibliophile",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       },
@@ -626,11 +657,11 @@
         "hasLevel": false
       },
       {
-        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_Bookish_4876ad16-8a20-36c5-8942-0e04d94b1361.png",
+        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_PerfectMonth_e5821412-1fd6-358c-8689-16cc0f2d6682.png",
         "quantity": 0,
-        "title": "Bookish",
+        "title": "Perfect Month",
         "isUnrevealedMysteryAchievement": false,
-        "hasLevel": false
+        "hasLevel": true
       }
     ]
   }
