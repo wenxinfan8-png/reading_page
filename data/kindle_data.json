@@ -176,7 +176,7 @@
     "utcEndTime": "2026-12-19T08:00:00.000Z",
     "start": "2026-12-17T00:00:00.000Z",
     "end": "2026-12-19T00:00:00.000Z",
-    "ttl": 1797734379
+    "ttl": 1797821739
   },
   "longest_daily_streak": {
     "duration": 86,
@@ -191,7 +191,7 @@
     "utcEndTime": "2026-12-19T08:00:00.000Z",
     "start": "2026-11-14T00:00:00.000Z",
     "end": "2026-12-19T00:00:00.000Z",
-    "ttl": 1797734379
+    "ttl": 1797821739
   },
   "longest_weekly_streak": {
     "duration": 23,
@@ -632,7 +632,7 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 12,
+    "daysLeftInCurrentChallenge": 11,
     "totalAvailableAchievements": 15,
     "totalEarnedAchievements": 8,
     "achievementsDisplayAttributes": [
